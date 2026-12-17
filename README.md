@@ -16,19 +16,22 @@ Todas las cifras son de trimestre móvil: el promedio de tres meses seguidos. Ha
 - **Reporte del DANE.** Es la información más oportuna. Trae los indicadores generales, la actividad económica, la posición ocupacional y la población fuera de la fuerza de trabajo.
 - **Microdatos de la GEIH.** Permiten desagregar la ocupación y el desempleo por sexo, edad, nivel educativo, autorreconocimiento étnico, posición ocupacional y tamaño de empresa.
 
-## Qué hay en cada sección
+## Cómo se usa
 
-| Sección | Contenido | Serie |
-|---|---|---|
-| Indicadores | Tasas de participación, ocupación, desempleo y subocupación, poblaciones y comparación entre ciudades | Desde 2007 |
-| Actividad económica | Ocupados por rama: composición, evolución y variación anual | Desde 2015 |
-| Posición ocupacional | Ocupados por posición: composición, evolución y variación anual | Desde 2010 |
-| Fuera de la fuerza de trabajo | Total y composición: oficios del hogar, estudio y otros | Desde 2010 |
-| Ocupación | Tasa de ocupación, ocupados, horas, ingreso laboral e informalidad por grupos | Desde 2021 |
-| Desempleo | Tasa de desempleo, desocupados y meses de búsqueda por grupos | Desde 2021 |
-| Descargas | Libros de Excel con todas las áreas o con un área | |
+1. **Elegir la fuente**, arriba: reporte del DANE o microdatos.
+2. **Elegir qué ver**, en el panel de la izquierda: tema, indicador, desagregación y hasta cuatro áreas para comparar. En celular, el panel se abre con «Cambiar selección».
+3. **Elegir la forma de verlo**, sobre la gráfica: **Barras** para un trimestre, **Evolución** para la serie o **Tabla** con la variación anual.
 
-En cada sección se pueden comparar hasta cuatro áreas y elegir el trimestre. El enlace que entrega «Copiar enlace» conserva las áreas elegidas.
+| Fuente | Tema | Contenido | Serie |
+|---|---|---|---|
+| Reporte del DANE | Indicadores generales | Tasas de participación, ocupación, desempleo y subocupación, y poblaciones | Desde 2007 |
+| Reporte del DANE | Actividad económica | Ocupados por rama | Desde 2015 |
+| Reporte del DANE | Posición ocupacional | Ocupados por posición | Desde 2010 |
+| Reporte del DANE | Fuera de la fuerza de trabajo | Total, oficios del hogar, estudio y otros | Desde 2010 |
+| Microdatos | Ocupación, ingresos e informalidad | Tasa de ocupación, ocupados, horas, ingreso laboral e informalidad por grupos | Desde 2021 |
+| Microdatos | Desempleo | Tasa de desempleo, desocupados y meses de búsqueda por grupos | Desde 2021 |
+
+Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el nombre de un grupo muestra su evolución. «Copiar enlace» guarda la selección completa.
 
 ## Cómo leer los resultados
 
@@ -44,16 +47,16 @@ En cada sección se pueden comparar hasta cuatro áreas y elegir el trimestre. E
 
 ## Descargas en Excel
 
-Cada sección tiene un botón de Excel con la serie completa de las áreas elegidas. Todos los libros terminan con una hoja «Catálogo», que trae la definición, la unidad y la fuente de cada indicador.
+El botón de Excel de cada gráfica trae la serie completa de las áreas elegidas. En «Descargas» están los libros con todas las áreas o con todas las desagregaciones de un área. Todos los libros terminan con una hoja «Catálogo», que trae la definición, la unidad y la fuente de cada indicador.
 
 ## Accesibilidad
 
 El tablero permite agrandar el texto, se recorre con el teclado y funciona en celular. En las gráficas de evolución, las flechas izquierda y derecha muestran el dato de cada trimestre. El archivo `index.html` también funciona descargado, sin conexión a internet.
 
-## Cómo insertar una sección en otro sitio web
+## Cómo insertar una gráfica en otro sitio web
 
 ```html
-<iframe src="https://estudiosccmpc.github.io/visor_geih/?insertar=1#/indicadores/17,COL" width="100%" height="900" style="border:0" title="Mercado laboral de Manizales A.M."></iframe>
+<iframe src="https://estudiosccmpc.github.io/visor_geih/?insertar=1#/indicadores/17,COL/evolucion/td" width="100%" height="900" style="border:0" title="Mercado laboral de Manizales A.M."></iframe>
 ```
 
 ## Actualización
