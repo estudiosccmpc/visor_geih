@@ -19,8 +19,10 @@ Todas las cifras son de trimestre móvil: el promedio de tres meses seguidos. Ha
 ## Cómo se usa
 
 1. **Elegir la fuente**, arriba: reporte del DANE o microdatos.
-2. **Elegir qué ver**, en el panel de la izquierda: tema, indicador, desagregación y hasta cuatro áreas para comparar. En celular, el panel se abre con «Cambiar selección».
+2. **Elegir qué ver**, en el panel de la izquierda, de arriba abajo: tema, indicador, desagregación, categoría, áreas para comparar (hasta cuatro) y periodo. En celular, el panel se abre con «Cambiar selección».
 3. **Elegir la forma de verlo**, sobre la gráfica: **Barras** para un trimestre, **Evolución** para la serie o **Tabla** con la variación anual.
+
+Con la categoría «Todas» se comparan los grupos entre sí (hombres y mujeres, por ejemplo). Al elegir una sola categoría, Barras y Tabla muestran esa categoría en las ciudades. En Evolución, los temas con más de cuatro categorías se ven de a una.
 
 | Fuente | Tema | Contenido | Serie |
 |---|---|---|---|
@@ -31,7 +33,7 @@ Todas las cifras son de trimestre móvil: el promedio de tres meses seguidos. Ha
 | Microdatos | Ocupación, ingresos e informalidad | Tasa de ocupación, ocupados, horas, ingreso laboral e informalidad por grupos | Desde 2021 |
 | Microdatos | Desempleo | Tasa de desempleo, desocupados y meses de búsqueda por grupos | Desde 2021 |
 
-Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el nombre de un grupo muestra su evolución. «Copiar enlace» guarda la selección completa.
+Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el nombre de una categoría muestra su evolución. Los tres íconos de la parte superior descargan en Excel lo que se ve, copian el enlace de la vista y abren las descargas completas.
 
 ## Cómo leer los resultados
 
@@ -39,7 +41,7 @@ Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el
 - Los resultados de las ciudades corresponden a la cabecera municipal y, donde aplica, a su área metropolitana (A.M.).
 - El ingreso laboral es el promedio mensual de los ocupados con ingreso reportado, en pesos de cada año, sin descontar la inflación.
 - La posición ocupacional y el tamaño de empresa solo se preguntan a los ocupados, por lo que no tienen tasa de ocupación ni de desempleo. En los desocupados se muestra la posición del último empleo.
-- En los microdatos, el asterisco (*) señala estimaciones con menos de 100 encuestas, de baja precisión. Con menos de 30 encuestas la cifra no se publica y aparece «s. d.».
+- En los microdatos, el asterisco (*) señala estimaciones con menos de 100 encuestas, de baja precisión. Con menos de 30 encuestas la cifra no se publica y se indica «Muestra insuficiente» con el número de encuestas. Es frecuente en Manizales A.M. en el autorreconocimiento étnico.
 - El DANE publica la composición de la población fuera de la fuerza de trabajo para 13 ciudades y áreas metropolitanas, no para las 23.
 - En las diez ciudades intermedias, la serie de microdatos comienza en mayo a julio de 2021.
 - Las franjas de fondo de las gráficas de evolución corresponden a los periodos de gobierno nacional.
@@ -47,7 +49,7 @@ Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el
 
 ## Descargas en Excel
 
-El botón de Excel de cada gráfica trae la serie completa de las áreas elegidas. En «Descargas» están los libros con todas las áreas o con todas las desagregaciones de un área. Todos los libros terminan con una hoja «Catálogo», que trae la definición, la unidad y la fuente de cada indicador.
+El ícono de Excel trae la serie completa de las áreas elegidas. En «Descargas completas» están los libros con todas las áreas o con todas las desagregaciones de un área. Todos los libros terminan con una hoja «Catálogo», que trae la definición, la unidad y la fuente de cada indicador.
 
 ## Accesibilidad
 
