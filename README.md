@@ -1,8 +1,8 @@
-# Mercado laboral de Manizales A.M.
+# Panorama del mercado laboral
 
 **Ver el tablero: https://estudiosccmpc.github.io/visor_geih/**
 
-Tablero interactivo del mercado laboral de Manizales A.M., con comparación entre las 23 ciudades y áreas metropolitanas de la Gran Encuesta Integrada de Hogares (GEIH) y Colombia. Lo elabora Estudios Económicos y Competitividad de la Cámara de Comercio de Manizales por Caldas, con la Escuela de Economía, Finanzas y Sostenibilidad de la Universidad de Manizales.
+Tablero interactivo para consultar, comparar y descargar las cifras del mercado laboral de Manizales A.M., otras 22 ciudades y áreas metropolitanas y Colombia, con datos de la Gran Encuesta Integrada de Hogares (GEIH) del DANE. Lo ponen a disposición Estudios Económicos y Competitividad, de la Cámara de Comercio de Manizales por Caldas, y la Escuela de Economía, Finanzas y Sostenibilidad, de la Universidad de Manizales.
 
 | Fuente | Trimestre más reciente | Última actualización |
 |---|---|---|
@@ -58,7 +58,7 @@ El tablero permite agrandar el texto, se recorre con el teclado y funciona en ce
 ## Cómo insertar una gráfica en otro sitio web
 
 ```html
-<iframe src="https://estudiosccmpc.github.io/visor_geih/?insertar=1#/indicadores/17,COL/evolucion/td" width="100%" height="900" style="border:0" title="Mercado laboral de Manizales A.M."></iframe>
+<iframe src="https://estudiosccmpc.github.io/visor_geih/?insertar=1#/indicadores/17,COL/evolucion/td" width="100%" height="900" style="border:0" title="Panorama del mercado laboral"></iframe>
 ```
 
 ## Actualización
@@ -74,4 +74,4 @@ Otros boletines e informes: [portal de Estudios Económicos](https://estudios.cc
 
 ## Cómo citar
 
-Cámara de Comercio de Manizales por Caldas y Universidad de Manizales (2026). *Mercado laboral de Manizales A.M.* Tablero interactivo. https://estudiosccmpc.github.io/visor_geih/
+Cámara de Comercio de Manizales por Caldas y Universidad de Manizales (2026). *Panorama del mercado laboral* Tablero interactivo. https://estudiosccmpc.github.io/visor_geih/
