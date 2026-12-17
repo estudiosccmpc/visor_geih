@@ -14,7 +14,7 @@ Tablero interactivo del mercado laboral de Manizales A.M., con comparación entr
 Todas las cifras son de trimestre móvil: el promedio de tres meses seguidos. Hay dos fuentes, que se publican en fechas distintas y se presentan por aparte:
 
 - **Reporte del DANE.** Es la información más oportuna. Trae los indicadores generales, la actividad económica, la posición ocupacional y la población fuera de la fuerza de trabajo.
-- **Microdatos de la GEIH.** Permiten desagregar la ocupación y el desempleo por sexo, edad, nivel educativo, autorreconocimiento étnico, posición ocupacional y tamaño de empresa.
+- **Microdatos de la GEIH.** Permiten desagregar la ocupación y el desempleo por sexo, edad, nivel educativo, posición ocupacional y tamaño de empresa.
 
 ## Cómo se usa
 
@@ -41,7 +41,7 @@ Un clic en una ciudad de las barras la agrega a la comparación, y un clic en el
 - Los resultados de las ciudades corresponden a la cabecera municipal y, donde aplica, a su área metropolitana (A.M.).
 - El ingreso laboral es el promedio mensual de los ocupados con ingreso reportado, en pesos de cada año, sin descontar la inflación.
 - La posición ocupacional y el tamaño de empresa solo se preguntan a los ocupados, por lo que no tienen tasa de ocupación ni de desempleo. En los desocupados se muestra la posición del último empleo.
-- En los microdatos, el asterisco (*) señala estimaciones con menos de 100 encuestas, de baja precisión. Con menos de 30 encuestas la cifra no se publica y se indica «Muestra insuficiente» con el número de encuestas. Es frecuente en Manizales A.M. en el autorreconocimiento étnico.
+- En los microdatos, el asterisco (*) señala estimaciones con menos de 100 encuestas, de baja precisión. Con menos de 30 encuestas la cifra no se publica y se indica «Muestra insuficiente» con el número de encuestas.
 - El DANE publica la composición de la población fuera de la fuerza de trabajo para 13 ciudades y áreas metropolitanas, no para las 23.
 - En las diez ciudades intermedias, la serie de microdatos comienza en mayo a julio de 2021.
 - Las franjas de fondo de las gráficas de evolución corresponden a los periodos de gobierno nacional.
